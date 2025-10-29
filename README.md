@@ -1,0 +1,2 @@
+# mygithubrepo
+test purpose
